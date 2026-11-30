@@ -3,8 +3,8 @@
   "short_name": "오늘의달고나",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#fcfaf8",
-  "theme_color": "#6ab59d",
+  "background_color": "#f5f7f2",
+  "theme_color": "#5e8c6a",
   "icons": [
     {
       "src": "cards/icon-app.png",
